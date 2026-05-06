@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bolivia</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f0f9ff;
+}
+
+header {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: #3b82f6;
+    text-align: center;
+    padding: 10px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e3a8a;
+    color: white;
+}
+
+#info {
+    text-align: center;
+    padding: 20px;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Departamentos de Bolivia</h1>
+</header>
+
+<nav>
+    <button onclick="laPaz()">La Paz</button>
+    <button onclick="cochabamba()">Cochabamba</button>
+    <button onclick="santaCruz()">Santa Cruz</button>
+    <button onclick="oruro()">Oruro</button>
+    <button onclick="potosi()">Potosí</button>
+    <button onclick="tarija()">Tarija</button>
+    <button onclick="chuquisaca()">Chuquisaca</button>
+    <button onclick="beni()">Beni</button>
+    <button onclick="pando()">Pando</button>
+</nav>
+
+<div id="info">
+    <h2>Haz clic en un departamento</h2>
+</div>
+
+<script>
+
+function laPaz(){
+    document.getElementById("info").innerHTML = `
+    <h2>La Paz</h2>
+    <img src="https://viajerosxbolivia.com/lugares-turisticos/la-paz/">
+    <p>Capital: La Paz</p>
+    <p>Clima: Frío</p>
+    <p>Turismo: Valle de la Luna</p>`;
+}
+
+function cochabamba(){
+    document.getElementById("info").innerHTML = `
+    <h2>Cochabamba</h2>
+    <img src="https://viajerosxbolivia.com/lugares-turisticos/cochabamba/">
+    <p>Capital: Cochabamba</p>
+    <p>Clima: Templado</p>
+    <p>Turismo: Cristo de la Concordia</p>`;
+}
+
+function santaCruz(){
+    document.getElementById("info").innerHTML = `
+    <h2>Santa Cruz</h2>
+    <img src="https://unifranz.edu.bo/pt/blog/santa-cruz-tierra-de-oportunidades-que-mira-con-optimismo-su-futuro/.jpg">
+    <p>Capital: Santa Cruz</p>
+    <p>Clima: Tropical</p>
+    <p>Turismo: Güembé</p>`;
+}
+
+function oruro(){
+    document.getElementById("info").innerHTML = `
+    <h2>Oruro</h2>
+    <img src="https://www.parlamentoandino.org/index.php/actualidad/noticias/853-fundacion-de-oruro-bolivia">
+    <p>Capital: Oruro</p>
+    <p>Clima: Frío</p>
+    <p>Turismo: Carnaval de Oruro</p>`;
+}
+
+function potosi(){
+    document.getElementById("info").innerHTML = `
+    <h2>Potosí</h2>
+    <img src="https://es.wikipedia.org/wiki/Potos%C3%AD">
+    <p>Capital: Potosí</p>
+    <p>Clima: Frío</p>
+    <p>Turismo: Cerro Rico</p>`;
+}
+
+function tarija(){
+    document.getElementById("info").innerHTML = `
+    <h2>Tarija</h2>
+    <img src="https://www.parlamentoandino.org/index.php/actualidad/conoce-tu-region/1803-tarija-cuna-del-vino-boliviano-y-escenario-de-ecosistemas-diversos">
+    <p>Capital: Tarija</p>
+    <p>Clima: Templado</p>
+    <p>Turismo: Ruta del vino</p>`;
+}
+
+function chuquisaca(){
+    document.getElementById("info").innerHTML = `
+    <h2>Chuquisaca</h2>
+    <img src="https://caminosandinos.travel/es/destination-listing/chuquisaca/">
+    <p>Capital: Sucre</p>
+    <p>Clima: Templado</p>
+    <p>Turismo: Centro histórico</p>`;
+}
+
+function beni(){
+    document.getElementById("info").innerHTML = `
+    <h2>Beni</h2>
+    <img src="https://www.alltrails.com/es/bolivia/beni/ciudades">
+    <p>Capital: Trinidad</p>
+    <p>Clima: Tropical</p>
+    <p>Turismo: Selva amazónica</p>`;
+}
+
+function pando(){
+    document.getElementById("info").innerHTML = `
+    <h2>Pando</h2>
+    <img src="https://www.eldiario.net/portal/2024/09/24/pando-celebra-86-anos-de-su-creacion/">
+    <p>Capital: Cobija</p>
+    <p>Clima: Tropical</p>
+    <p>Turismo: Naturaleza</p>`;
+}
+
+</script>
+
+</body>
+</html>
